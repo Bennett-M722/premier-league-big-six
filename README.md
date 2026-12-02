@@ -1,8 +1,8 @@
 # What determines success in the Premier League?
 
-[Download the full report (HTML)](report.html?raw=true) · [View the R code](analysis.R)
+[Read the full report](report.md) · [View the R code](analysis.R) · [Browse the match data](data/)
 
-Open the downloaded report in your browser to explore the interactive charts.
+For interactive charts, [download the HTML report](https://github.com/Bennett-M722/premier-league-big-six/raw/refs/heads/main/report.html) and open the saved file in your browser.
 
 Across the five seasons from 2021–22 through 2025–26, did England's traditional Big Six earn the most points? I used match results to compare clubs across seasons, then explored how home advantage, shots and halftime leads related to match outcomes.
 
@@ -15,4 +15,4 @@ Bennett Mislock · University of Virginia · R, ggplot2, Plotly and Shiny. [Matc
 
 ![Total Premier League points across five seasons, led by Manchester City, Arsenal and Liverpool.](points-by-club.png)
 
-The R script expects the five season CSVs in its working directory. From 2025–26 back to 2021–22, their filenames are `E0.csv`, `E0 (1).csv`, `E0 (2).csv`, `E0 (3).csv` and `E0 (4).csv`.
+To run the analysis, open R from the repository root and run `source("analysis.R")`. The script reads 1,900 matches from the five season files in [data/](data/), from `2021-22.csv` through `2025-26.csv`.

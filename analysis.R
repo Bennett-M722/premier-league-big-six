@@ -15,11 +15,11 @@ library(shiny)
 # First, let's load all of our data and create a data frame with all of our observations. 
 # We also only keep the relevant variables from our original csv files.
 
-Season_25_26 <- read.csv("E0.csv")
-Season_24_25<- read.csv("E0 (1).csv")
-Season_23_24<- read.csv("E0 (2).csv")
-Season_22_23 <- read.csv("E0 (3).csv")
-Season_21_22 <- read.csv("E0 (4).csv")
+Season_25_26 <- read.csv("data/2025-26.csv")
+Season_24_25 <- read.csv("data/2024-25.csv")
+Season_23_24 <- read.csv("data/2023-24.csv")
+Season_22_23 <- read.csv("data/2022-23.csv")
+Season_21_22 <- read.csv("data/2021-22.csv")
 
 
 # STEP 1: Put all five seasons into one list
